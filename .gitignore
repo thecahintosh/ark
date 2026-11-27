@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.bak
+*.bak.*
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+coverage/
+*.log
